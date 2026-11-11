@@ -1,0 +1,35 @@
+/* Navigation styling */
+header {
+    text-align: center;
+}
+body {
+    background-color: hsl(30, 100%, 20%) 
+}
+.navbar {
+    background-color: #000000 
+}
+
+/* Navigation links */
+.nav-link,
+.navbar-brand {
+    color: #ffffff;
+}
+
+/* Navigation hover */
+.nav-link:hover {
+    color: rgb(153, 235, 255);
+}
+
+/* Picture */
+img {
+    width: 50%;
+    height: auto;
+    position: left;
+    
+}
+
+/* Footer styling */
+.footer {
+    background-color: #000000;
+    color: #ffffff;
+}
