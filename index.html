@@ -2,76 +2,198 @@
 <html lang="en">
     <head>
         <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>My Coffee Page</title>
 
         <!--embedding bootstrap-->
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
         <link href="style.css" rel="stylesheet">
 
+        <!--Embedded Google Font-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&display=swap" rel="stylesheet">
+
     </head>
-    <body class="d-flex flex-column min-vh-100">
+    <!--nav bar-->
+    <body>
         <header>
-            <div class="container">
-                <div class="row">
-                    <div class="col">
-                        <h1>Axel's Coffee Shop</h1>
-                    </div>
-                </div>
-            </div>
+            <nav class="navbar">
+                <a class="navbar-brand" id="logo" href="#home">
+                    <img src="./Pictures/cup-of-coffee.svg" alt="" width="32" height="32">
+                    Coffee Shop
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Promotions</a></li>
+                    <li><a href="#">Menu</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
         </header>
-
-        <!-- Navigation Bar -->
-        <nav class="navbar sm:navbar-expand bg-1 fg-2">
-            <div class="container-fluid">
-                <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
-                </button>
-                <dialog class="drawer drawer-end" tabindex="-1" id="navbarNav" aria-labelledby="navbarNavLabel">
-                    <div class="drawer-body">
-                        <ul class="navbar-nav">
-                            <li class="nav-item">
-                                <a class="nav-link active" aria-current="page" href="#">Home</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link active" aria-current"page" href="#">Menu</a>
-                                <li class="nav-item">
-                                    <a class="nav-link active" aria-current="page" href="#">Contact</a>
-                                </li>
-                        </ul>
-                    </div>
-                </dialog> 
-            </div>
-        </nav>
-
         <!--Main Content -->
-        <main class="flex-grow-1">
-            <div class="container">
-                <div class="row">
-                    <div class="md:col-8">
-                        <p>Pumpking Spice Latte</p>
-                        <img src="Pictures/pumpkin.jpg" alt="pumpkin-spice">
-                    </div>
-                    <div class="md:col-4">
-                        Frappuccino
-                        <img src="Pictures/frappuccino.jpg" id=first-image alt="frapp">
+        <main>
+            <section id="opener">
+                <div class="container">
+                    <h1>Good Coffee, Slowly made..</h1>
+                    <p>Small-batch coffee, simple pastries, and a quiet place to sit.
+                    <img src="./Pictures/emmanuel-lozano-vmpk4_yPtRA-unsplash.jpg" width="50" height="50">
+                    </p>
+                </div>
+            </section>
+            <br>
+            <section id="promotions">
+                <div class="container">
+                    <h1>Promotions</h1>
+                    <p>A few ways to save on your next cup</p>
+                    <div class="headings">
+                        <div>
+                            <h2>Seasonal Special</h2>
+                            <p>Try our Pumpkin Spice Latte<br>
+                            this season and add a pastry<br>
+                            for $2.</p>
+                            <img src="./Pictures/pumpkin.jpg" alt="" width="32" height="32">
+                        </div>
+                        <div>
+                            <h2>Tuesday Two-for-One</h2>
+                            <p>Buy any drip coffee or tea<br>
+                            on Tuesday and get a<br>second one free.
+                            </p> <img src="./Pictures/coffee-and-tea.jpg" alt="" width="30" height="30">
+                        </div>
+                        <div>
+                            <h2>Loyalty Card</h2>
+                            <p>Collect 10 stamps and your next drink is on us. Just ask<br>
+                            at the counter.
+                            </p>
+                        </div>
                     </div>
                 </div>
-            </div>
-        </main>
+            </section>
+            <br>
+            <!--table-->
+            <section id="menu">
+                <div class="container">
+                    <h1>Menu</h1>
+                    <table border="1">
+                        <p>Everything is made to order.</p>
+                        <tr>
+                            <td><strong>Drink</strong></td> 
+                            <td><strong>Description</strong></td>
+                            <td><strong>Price</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Espresso</strong></td>
+                            <td>
+                                A short, strong shot of our house blend 
+                            </td>
+                            <td>$3.00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Latte</strong></td>
+                            <td>
+                                Espresso with steamed milk and light foam
+                            </td>
+                            <td>$4.75</td>
+                        </tr>
 
-        <!-- Footer -->
-        <footer class="footer mt-auto py-3">
-            <div class="container">
-                <div class="row">
-                    <div class="col">
-                        Copyright &copy; 2026. All Rights Reserved.
+                        <tr>
+                            <td><strong>Cappuccino</strong></td>
+                            <td>
+                                Equal parts espresso, steamed milk and foam
+                            </td>
+                            <td>$4.50</td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>Pumpkin Spice Latte</strong></td>
+                            <td>
+                                Latte with Pumpkin, cinnamon and nutmeg
+                            </td>
+                            <td>$5.20</td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>Cold Brew</strong></td>
+                            <td>
+                                Steeped for 18 hours and served over ice.
+                            </td>
+                            <td>$4.50</td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>Chai Latte</strong></td>
+                            <td>
+                                Spiced black tea with steamed milk
+                            </td>
+                            <td>$4.75</td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>Hot Chocolate</strong></td>
+                            <td>
+                                Rich cocoa with steamed milk
+                            </td>
+                            <td>$4.00</td>
+                        </tr>
+                    </table>
+                </div>
+            </section>
+            <br>
+            <!--video/audio-->
+            <section id="aboutUs">
+                <div class="container">
+                    <h2>About Us</h2>
+                    <div class="paragraph">
+                        <p>
+                        We started with one small espresso machine and a simple idea: make every cup with care.<br>
+                        Today we still roast in small batches and bake our pastries each morning.<br>
+                        <br>
+                        Watch how a latte comes together, then stop by and try one yourself.<br>
+                        </p>
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/pBSd7CLrQAo?si=30REVAFIFu-Ir2V5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                     </div>
                 </div>
+            </section>
+            <br>
+            <!--Contact & Email signup-->
+            <section id="contact" class="section section-alt">
+                <div class="container">
+                    <div class="container">
+                        <div class="col-md-6">
+                            <h2>Stay in the loop</h2>
+                            <p class="section-intro"> Get new promotions in your inbox.</p>
+                            <form id="signup-form" novalidate>
+                                <label for="email" class="form-label">Email address</label>
+                                <div class="input-group">
+                                    <input type="email" id="email" name="email" class="form-control" placeholder="you@example.com" autocomplete="email" required>
+                                    <button type="submit" class="btn btn-esspresso">Subscribe</button>
+                                </div>
+                                <p id="signup-message" class="signup-message" role="status" aria-live="polite"></p>
+                            </form>
+                        </div>
+                        <div class="col-md-6">
+                            <h3>Vist us</h3>
+                            <address>
+                                123 Main Street<br>
+                                Your City, ST 00000
+                            </address>
+                            <p class="hours">
+                            Mon&ndash;Fri 7am&ndash;6pm<br>
+                            Sat&ndash;Sun 8am&ndash;4pm
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="container">
+                <p>&copy; 2026 Company, Inc</p>
             </div>
         </footer>
-
-
-        <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+        <!--Script-->
+        <script src="script.js"></script>
     </body>
 </html>
