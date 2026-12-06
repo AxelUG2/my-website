@@ -1,12 +1,45 @@
-body {
-    background-color: hsl(30, 100%, 20%);
+/* ---------- Colors and base ---------- */
+:root {
+    --bg: #faf7f2;          
+    --bg-alt: #f1ebe2;     
+    --text: #2b1d14;        
+    --muted: #5e4d41;       
+    --accent: #8a4b2a;      
+    --line: #ddd2c4;
 }
 
-/* Navigation styling */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: "Baloo 2", system-ui, sans-serif;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+h1 { font-size: clamp(2.4rem, 6vw, 3.6rem); }
+h2 { font-size: 2rem; margin-bottom: 0.5rem; }
+h3 { font-size: 1.25rem; }
+
+a { color: var(--accent); }
+
+/* ---------- Header and navigation ---------- */
+header {
+    background-color: var(--bg);
+    border-bottom: 1px solid var(--line);
+}
+
 .navbar {
-    background-color: #000000; 
-    margin: 0px;
-    padding: 10px;
+    margin: 0;
+    padding: 10px 0;
 }
 
 #logo {
@@ -20,32 +53,175 @@ body {
     gap: 0.5rem;
 }
 
-/* Navigation links */
-.nav-links {
-    list-style-type: none;
+.nav-links .nav-link {
+    color: var(--text);
+    font-size: 0.95rem;
+    padding: 0.75rem 1rem;
+}
+
+.nav-links .nav-link:hover,
+.nav-links .nav-link:focus {
+    color: var(--accent);
+}
+
+/* ---------- Sections ---------- */
+.hero {
+    padding: 4rem 0;
+}
+
+.section {
+    padding: 4rem 0;
+}
+
+.section-alt {
+    background-color: var(--bg-alt);
+}
+
+.section-intro {
+    color: var(--muted);
+    margin-bottom: 2rem;
+}
+
+.lead {
+    color: var(--muted);
+    margin: 1.25rem 0 1.75rem;
+}
+
+/* Keep headings from hiding under the top of the page when linked */
+section[id] {
+    scroll-margin-top: 1rem;
+}
+
+/* ---------- Pictures ---------- */
+.hero-figure {
     margin: 0;
-    padding: 0;
-    background-color: #333333;
-    font-size: 15px;
+}
+
+/* Photos are portrait, so each one is cropped to a set shape with object-fit.
+   Change object-position (e.g. "center 40%") to move which part stays visible. */
+.hero-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center 60%;
+    border-radius: 8px;
+}
+
+.promo-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center 60%;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+.menu-figure {
+    margin: 0;
+}
+
+.menu-figure img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center 50%;
+    border-radius: 8px;
+}
+
+.menu-figure figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    color: var(--muted);
+}
+
+.about-icon {
+    width: 110px;
+    height: auto;
+    margin-top: 1rem;
+}
+
+/* ---------- Buttons ---------- */
+.btn-espresso {
+    background-color: var(--text);
+    border-color: var(--text);
     color: #ffffff;
-    display: flex;
+    padding: 0.6rem 1.5rem;
+    border-radius: 4px;
 }
 
-.nav-links li a {
-    display: block;
-    color: #fff;
-    background-color: #000;
-    padding: 14px 16px;
-    text-decoration: none;
+.btn-espresso:hover,
+.btn-espresso:focus {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
 }
 
-/*main*/
+/* ---------- Promotion cards ---------- */
+.promo-card {
+    height: 100%;
+    padding: 1.5rem;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background-color: #ffffff;
+}
 
-.headings {
-    display: flex;
-    padding: 0 10px;
-}    
-/*---Email Signup---*/
+.promo-card p {
+    color: var(--muted);
+    margin-bottom: 0;
+}
+
+/* ---------- Menu table ---------- */
+.menu-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border: 1px solid var(--line);
+}
+
+.menu-table caption {
+    caption-side: top;
+    padding: 0 0 0.75rem;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.menu-table thead th {
+    background-color: var(--text);
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.8rem;
+    padding: 0.9rem 1rem;
+    text-align: left;
+}
+
+.menu-table tbody th,
+.menu-table tbody td {
+    padding: 0.9rem 1rem;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+    text-align: left;
+}
+
+.menu-table tbody th {
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.menu-table tbody tr:hover {
+    background-color: var(--bg);
+}
+
+.menu-table .price {
+    text-align: right;
+    white-space: nowrap;
+    font-weight: 600;
+}
+
+/* ---------- Email signup ---------- */
 .signup-message {
     min-height: 1.5em;
     margin-top: 0.75em;
@@ -53,7 +229,7 @@ body {
 }
 
 .signup-message.success { color: #1e6b3a; }
-.signup-message.error { color: #a12622; }
+.signup-message.error   { color: #a12622; }
 
 address {
     margin-bottom: 0.75rem;
@@ -62,13 +238,33 @@ address {
 .hours {
     color: var(--muted);
 }
-/*Footer styling*/
-footer {
-    display: flex;
-    flex-direction: column;
-    margin-top: auto;
-    text-align: left;
-    font-weight: bold;
-    background-color: #000;
-    color: #fff;
+
+/* ---------- Footer ---------- */
+.site-footer {
+    background-color: var(--text);
+    color: #ffffff;
+    padding: 1.5rem 0;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+.site-footer .credits {
+    margin-top: 0.25rem;
+    font-size: 0.8rem;
+    opacity: 0.85;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 575.98px) {
+    .hero,
+    .section {
+        padding: 2.5rem 0;
+    }
+
+    .menu-table tbody th {
+        white-space: normal;
+    }
 }
